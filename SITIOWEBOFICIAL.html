@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sembrando Respeto, Cosechando Paz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1b1b1b;
+            --secondary: #9E2A2B;
+            --accent: #5E5473;
+            --light: #e5e5e5;
+            --dark: #000000;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--light); color: var(--dark); line-height: 1.6; }
+
+        /* Navegación */
+        nav { background: var(--primary); padding: 1rem; position: sticky; top: 0; z-index: 1000; display: flex; flex-wrap: wrap; justify-content: center; }
+        nav a { color: white; text-decoration: none; margin: 0.5rem 1rem; font-weight: bold; font-size: 0.9rem; cursor: pointer; transition: 0.3s; }
+        nav a:hover { color: var(--secondary); }
+
+        /* Secciones */
+        section { display: none; padding: 4rem 2rem; max-width: 1000px; margin: auto; animation: fadeIn 0.5s; }
+        .active { display: block; }
+
+        h1, h2 { color: var(--primary); margin-bottom: 1.5rem; }
+        p { margin-bottom: 1rem; text-align: justify; }
+        /* Cartel */
+        .poster { background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; padding: 3rem; border-radius: 20px; text-align: center; border: 10px solid #fff; box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
+        .poster h2 { color: white; font-size: 3rem; text-transform: uppercase; }
+        .poster-tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 2rem; }
+        .tip { background: rgba(255,255,255,0.2); padding: 1rem; border-radius: 10px; }
+
+        /* Fuentes */
+        .sources { margin-top: 3rem; padding-top: 1rem; border-top: 2px solid #ddd; font-size: 0.8rem; color: #666; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a onclick="showPage('home')">Inicio</a>
+    <a onclick="showPage('sub1')">¿Qué es?</a>
+    <a onclick="showPage('sub2')">Tipos</a>
+    <a onclick="showPage('sub3')">Causas</a>
+    <a onclick="showPage('sub4')">Consecuencias</a>
+    <a onclick="showPage('sub5')">Estadísticas</a>
+    <a onclick="showPage('sub6')">Cartel</a>
+    <a onclick="showPage('sub7')">Videos</a>
+    <a onclick="showPage('sub8')">Podcast</a>
+</nav>
+
+<section id="home" class="active">
+    <h1>La Violencia</h1>
+    <p>La violencia es una de las problemáticas más graves y extendidas de nuestra sociedad actual. Se presenta de múltiples formas, y puede ocurrir en diferentes ámbitos como el hogar, la escuela, el trabajo, las relaciones de pareja o los espacios públicos.</p>
+    <p>Cada día, miles de personas alrededor del mundo sufren sus consecuencias devastadoras: heridas físicas, traumas emocionales, pérdida de vidas, desintegración familiar y un alto costo social y económico. La violencia no solo daña a las víctimas directas, sino que afecta a comunidades enteras y perpetúa ciclos de dolor y desigualdad.
+    <p>En este sitio buscamos visibilizar esta realidad, proporcionar información confiable y basada en evidencia, fomentar la reflexión profunda sobre sus causas y consecuencias. Creemos firmemente que el conocimiento, la educación y la sensibilización son herramientas poderosas para romper el silencio y construir una cultura de paz, respeto y convivencia armónica.</p>
+    <img src="https://www.elplural.com/uploads/s1/80/88/92/fear-1131143-1920.jpeg" width="100%"
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="Jóvenes hablando" style="width:100%; border-radius:10px;">
+        </div>
+    </div>
+    <div class="sources">Elaborado por: Escudero M. Joel, Escudero O. Dámaris, Hernández P. Meredith, López C. Dante, Noriega J. Moisés, Pérez P. Karla, Rodríguez H. Ana</div>
+</section>
+
+<section id="sub1">
+    <h2>¿Qué es la violencia?</h2>
+    <p>La Organización Mundial de la Salud define a la violencia como el uso intencional de la fuerza física, amenazas contra uno mismo, otra persona, un grupo o una comunidad que tiene como consecuencia o es muy probable que tenga como consecuencia un traumatismo, daños psicológicos, problemas de desarrollo o la muerte.[1]</p>
+    <h3>Impacto de la violencia en Adolescentes</h3>
+    <p>Se estima que en el mundo suceden unos 193 000 homicidios cada año entre jóvenes de 15 a 29 años, lo que convierte al homicidio en una de las principales causas de muerte  de las personas en este grupo de edad. Las tasas de homicidio juvenil varían enormemente entre países, y también dentro de un mismo país. Entre 2000 y 2019 disminuyeron en la mayoría de los países, aunque esta disminución fue mayor en los países de ingreso alto frente a los de ingreso bajo o mediano. La mayoría de las víctimas de homicidio juvenil son hombres, al igual que la mayoría de los perpetradores.</p>
+    <p>Por cada persona joven asesinada con violencia, muchas otras sufren lesiones que requieren de tratamiento hospitalario. Los ataques con armas de fuego provocan lesiones letales con mayor frecuencia que los asaltos con puños, patadas, cuchillos y objetos contundentes.</p>
+    <p>La violencia sexual también afecta a una proporción significativa de los jóvenes. Por ejemplo, 1 de cada 5 niñas y 1 de cada 7 niños declaran haber sufrido abusos sexuales.</p>
+    <p>Las peleas físicas y el acoso también son comunes entre las personas jóvenes. Un estudio realizado en 40 países en desarrollo reveló que, de media, lo sufrían el 42% de los niños y el 37% de las niñas.</p>
+    <p>Los homicidios juveniles y la violencia no letal no solo contribuyen enormemente al lastre a nivel mundial de muertes prematuras, lesiones y discapacidades, sino que también tienen un impacto grave (a menudo de por vida) en el desarrollo psicológico y el funcionamiento social de las víctimas que puede afectar sus familias, sus amigos y comunidades. La violencia juvenil aumenta los costos en servicios de salud, protección social y justicia penal, reduce la productividad y disminuye el valor de las propiedades.[2]</p>
+    <img src="https://www.cetys.mx/noticias/wp-content/uploads/2024/10/young-child-getting-physical-abuse-from-parent-1.jpg" width="100%"
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="Jóvenes hablando" style="width:100%; border-radius:10px;">
+ </div>
+    </div>
+    <div class="sources">[1] Instituto Nacional Electoral. (Julio de 2020). ¿Qué es la violencia? Obtenido de Igualdad INE: https://igualdad.ine.mx/wp-content/uploads/2020/07/Guia_Prevencion_Violencia_Politica_Texto_1.pdf
+    [2] Organización Mundial de la Salud. (31 de Octubre de 2024). Violencia juvenil. Obtenido de Organización Mundial de la Salud: https://www.who.int/es/news-room/fact-sheets/detail/youth-violence</div>
+    <div class="sources">Elaboró: Rodríguez Hernández Ana Zafira</div>
+</section>
+
+<section id="sub2">
+    <h2>Tipos de Violencia</h2>
+    <ul>
+        <li><strong>Violencia Física:</strong> Uso de fuerza física, armas u objetos para infligir daño no accidental, causando lesiones internas, externas o ambas.</li>
+        <li><strong>Violencia Psicológica:</strong> Actos u omisiones que afectan la estabilidad emocional de la víctima, como insultos, humillaciones, amenazas o abandono. Conduce a depresión, aislamiento y baja autoestima.</li>
+        <li><strong>Violencia Económica:</strong> Control o limitación de los recursos financieros de la víctima, afectando su supervivencia económica. Incluye desigualdad salarial por el mismo trabajo.
+        <li><strong>Violencia Patrimonial:</strong> Daño, destrucción o retención de bienes, documentos o recursos de la víctima, afectando su subsistencia y derechos.</li>
+        <li><strong>Violencia Sexual:</strong> Actos que dañan el cuerpo o la sexualidad de la víctima, atentando contra el consentimiento, libertad, dignidad e integridad.</li>
+        <li><strong>Violencia Digital:</strong> Conductas hostiles y repetitivas en entornos digitales para causar daño o molestias, como mensajes agresivos o intimidatorios, difusión de contenido íntimo sin consentimiento, sextorsión o stalkeo de redes sociales.</li>
+        <li><strong>Violencia de Género:</strong> Acción u omisión intencional que daña a una mujer porque considera que no cumple con la función o rol que “tradicionalmente” le corresponde. Es parte de una violencia estructural que responde a una lógica binaria naturalizada, que da cuenta de la existencia de desigualdades y desequilibrios producidos culturalmente entre mujeres y hombres. Bajo esta lógica se establecen privilegios, oportunidades, ventajas, posiciones y recursos de manera desigual, según el sexo de las personas.[3]</li>
+    </ul>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* Contenedor Principal del Carrusel */
+        .carousel-container {
+            position: relative;
+            max-width: 900px;
+            margin: 20px auto;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Contenedor de las diapositivas */
+        .carousel-slide {
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            width: 500%; /* 100% x 5 imágenes */
+        }
+
+        /* Estilo de cada diapositiva */
+        .slide {
+            width: 20%; /* Cada imagen ocupa 1/5 del contenedor */
+            position: relative;
+            height: 450px;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.7); /* Oscurece un poco para que el texto resalte */
+        }
+
+        /* Leyendas (Captions) */
+        .caption {
+            position: absolute;
+            bottom: 40px;
+            left: 40px;
+            right: 40px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .caption h3 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #9E2A2B; /* Rojo Óxido para énfasis */
+        }
+
+        /* Botones de Navegación */
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.3);
+            border: none;
+            color: white;
+            font-size: 2rem;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: 0.3s;
+            z-index: 10;
+        }
+
+        .btn:hover {
+            background: #000000; /* Negro al pasar el mouse */
+        }
+
+        .prev { left: 20px; }
+        .next { right: 20px; }
+
+        /* Indicadores (Puntos) */
+        .dots-container {
+            position: absolute;
+            bottom: 15px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .dot {
+            height: 12px;
+            width: 12px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+    </style>
+</head>
+<body>
+
+<div class="carousel-container">
+    <!-- Imágenes -->
+    <div class="carousel-slide" id="slider">
+        <!-- Slide 1: Física -->
+        <div class="slide">
+            <img src="https://revcocmed.sld.cu/public/journals/1/cover_article_4516_es_ES.jpg" alt="Violencia Física">
+            <div class="caption">
+                <h3>Violencia Física</h3>
+            </div>
+        </div>
+        <!-- Slide 2: Psicológica -->
+        <div class="slide">
+            <img src="https://pymstatic.com/118409/conversions/causas-hombres-soportar-maltrato-wide.jpg" alt="Violencia Psicológica">
+            <div class="caption">
+                <h3>Violencia Psicológicógica</h3>
+            </div>
+        </div>
+        <!-- Slide 3: Económica -->
+        <div class="slide">
+            <img src="https://signpost-colombia.zendesk.com/hc/article_attachments/34370970325917" alt="Violencia Económica">
+            <div class="caption">
+                <h3>Violencia Económica</h3>
+            </div>
+        </div>
+        <!-- Slide 4: Digital -->
+        <div class="slide">
+            <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/b156/live/a6776f60-ceab-11f0-83ff-5d092210839a.jpg.webp" alt="Violencia Digital">
+            <div class="caption">
+                <h3>Violencia Digital</h3>
+            </div>
+        </div>
+        <!-- Slide 5: Género -->
+        <div class="slide">
+            <img src="https://www.gaceta.unam.mx/wp-content/uploads/2023/11/231127-aca5-des-f1-congreso-sobre-violencias-genero.jpg" alt="Violencia de Género">
+            <div class="caption">
+                <h3>Violencia de Género</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controles -->
+    <button class="btn prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="btn next" onclick="moveSlide(1)">&#10095;</button>
+
+    <!-- Puntos -->
+    <div class="dots-container">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+    </div>
+</div>
+
+<script>
+    let counter = 0;
+    const slider = document.getElementById('slider');
+    const dots = document.querySelectorAll('.dot');
+
+    function updateDots() {
+        dots.forEach(dot => dot.classList.remove('active'));
+        dots[counter].classList.add('active');
+    }
+
+    function moveSlide(direction) {
+        counter += direction;
+        if (counter > 4) counter = 0;
+        if (counter < 0) counter = 4;
+        
+        slider.style.transform = 'translateX(' + (-counter * 20) + '%)';
+        updateDots();
+    }
+
+    function currentSlide(index) {
+        counter = index;
+        slider.style.transform = 'translateX(' + (-counter * 20) + '%)';
+        updateDots();
+    }
+
+    // Auto-reproducción cada 5 segundos
+    setInterval(() => {
+        moveSlide(1);
+    }, 5000);
+</script>
+
+</body>
+</html> </div>
+    </div>
+    <div class="sources">[3] Organización Mundial de la Salud. (31 de Octubre de 2024). Violencia juvenil. Obtenido de Organización Mundial de la Salud: https://www.who.int/es/news-room/fact-sheets/detail/youth-violence</div>
+    <div class="sources">Elaboró: Noriega Jiménez Moisés Elí</div>
+        </div>
+    </div>
+</section>
+
+<section id="sub3">
+    <h2>Causas de la Violencia</h2>
+    <p>Existen múltiples causas que pueden contribuir a la violencia en los seres humanos, y estas pueden variar de una persona a otra y de una situación a otra. Algunas posibles causas incluyen:</p>
+    <ul>
+       <li><strong>Exposición a la violencia en la niñez:</strong> Los niños que son testigos o víctimas de la violencia en el hogar o en su entorno pueden aprender a resolver los conflictos mediante la violencia.</li>
+       <li><strong>Abuso de sustancias:</strong> El consumo de drogas y alcohol puede disminuir la capacidad de una persona para controlar sus impulsos y aumentar la probabilidad de comportamientos violentos.</li>
+       <li><strong>Problemas mentales:</strong> Algunas enfermedades mentales como la esquizofrenia, el trastorno bipolar y el trastorno límite de la personalidad pueden aumentar el riesgo de comportamientos violentos.</li>
+       <li><strong>Factores sociales y culturales:</strong> La desigualdad económica, la discriminación y otros factores sociales pueden contribuir a la violencia en algunas comunidades.
+    </ul>
+<p></p>
+    <p>En cuanto a la carga genética de la violencia, hay evidencia de que ciertos rasgos de personalidad y ciertos factores biológicos pueden estar asociados con una mayor propensión a la violencia.</p>
+    <p>Por ejemplo, algunas investigaciones sugieren que la baja actividad de la serotonina, un neurotransmisor, puede estar relacionada con una mayor agresividad y violencia. Sin embargo, es importante tener en cuenta que la genética no es el único factor que contribuye a la violencia, y que el entorno y las experiencias de vida también pueden desempeñar un papel importante.[4]</p>
+<img src="https://estudiantes-argentina.unir.net/wp-content/uploads/2023/09/violenciaescolar1.jpg" width="100%"
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="Jóvenes hablando" style="width:100%; border-radius:10px;">
+    <div class="sources">[4] Equipo IUCPOL . (18 de Noviembre de 2023). Principales causas de la violencia. Obtenido de IUCPOL: https://iucpol.com/genetica-y-violencia-causas/?srsltid=AfmBOooPaXokgRxzAwC6SmMdj0gqiJD-rAeISJ5FW8vFXxRhXbaxOsvM</div>
+    <div class="sources">Elaboró: Pérez Pérez Karla Itahí</div>
+</section>
+
+<section id="sub4">
+    <h2>Consecuencias de la Violencia</h2>
+    <p>Las consecuencias de la violencia son amplias y pueden ser de distinta naturaleza:</p>
+    <ul>
+        <li><strong>Consecuencias Físicas:</strong> Se reflejan en lesiones graves, embarazos no deseados, mayor vulnerabilidad a enfermedades y, en los casos más extremos, homicidio.</li>
+        <li><strong>Consecuencias psicológicas:</strong> Se expresan en ansiedad, depresión, baja autoestima y aislamiento, así como en trastornos del sueño y la alimentación.</li>
+        <li><strong>Consecuencias sociales:</strong> Se manifiestan en la ruptura de vínculos familiares y comunitarios, la estigmatización y la reproducción intergeneracional de la violencia.</li>
+        <li><strong>Consecuencias económicas:</strong> Implican pérdida de ingresos, dependencia económica y mayor necesidad de recursos para la atención sanitaria y social de las víctimas.[5]</li>
+<p></p>
+<img src="https://manuelcassinello.com/wp-content/uploads/2024/12/trastornos.webp" width="100%"
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="Jóvenes hablando" style="width:100%; border-radius:10px;">
+    </ul>
+    <div class="sources">[5] Gómez, M. I. (7 de Octubre de 2025). Violencia. Obtenido de Concepto: https://concepto.de/violencia/</div>
+    <div class="sources">Elaboró: Escudero Ortiz Dámaris Leilani</div>
+</section>
+<section id="sub5">
+    <h2>Análisis Histórico de la Violencia en México</h2>
+    <p>A continuación se presenta un resumen de las carpetas de investigación iniciadas entre 2011 y 2022, destacando las tendencias y máximos históricos en delitos de alto impacto.</p>
+
+    <div class="stats-grid">
+        <!-- Tarjeta 1: Homicidio y Feminicidio -->
+        <div class="stat-card">
+            <h3>Homicidio Doloso y Feminicidio</h3>
+            <div class="big-number">287,254</div>
+            <p class="subtitle">Total de carpetas (2011-2022)</p>
+            <div class="chart-bar-container">
+                <div class="chart-label">Máximo (2019): 30,440</div>
+                <div class="progress-bar"><div class="progress-fill" style="width: 100%; background: #e74c3c;"></div></div>
+                <div class="chart-label">Mínimo (2014): 15,520</div>
+                <div class="progress-bar"><div class="progress-fill" style="width: 51%; background: #3498db;"></div></div>
+            </div>
+            <ul class="stat-list">
+                <li>De 2020 a 2022 la tendencia va a la baja, cerrando en 27,220 carpetas.</li>
+            </ul>
+        </div>
+
+        <!-- Tarjeta 2: Violencia Familiar y de Género -->
+        <div class="stat-card">
+            <h3>Violencia Familiar y de Género</h3>
+            <div class="big-number">276,071</div>
+            <p class="subtitle">Máximo histórico alcanzado en 2022</p>
+            <div class="chart-bar-container">
+                <div class="chart-label">Acumulado (2015-2022): 1,610,840</div>
+                <div class="progress-bar"><div class="progress-fill" style="width: 100%; background: #c0392b;"></div></div>
+            </div>
+            <ul class="stat-list">
+                <li>Desde 2015, este delito <strong>nunca ha registrado una reducción</strong> anual.</li>
+                <li>Desde 2019 no se ha bajado de las 200 mil carpetas anuales.</li>
+            </ul>
+        </div>
+
+        <!-- Tarjeta 3: Delitos Sexuales -->
+        <div class="stat-card">
+            <h3>Libertad y Seguridad Sexual</h3>
+            <div class="big-number">82,709</div>
+            <p class="subtitle">Carpetas registradas en 2022 (+19%)</p>
+            <div class="chart-bar-container">
+                <div class="chart-label">Tendencia: Al alza constante</div>
+                <div class="progress-bar"><div class="progress-fill" style="width: 85%; background: #f1c40f;"></div></div>
+            </div>
+            <ul class="stat-list">
+                <li>Puntos clave de aumento: 2019 (+24%) y 2021 (+28%).</li>
+            </ul>
+        </div>
+
+        <!-- Tarjeta 4: Otros Delitos de Impacto -->
+        <div class="stat-card">
+            <h3>Otros Delitos (Máximos 2022)</h3>
+            <div class="mini-stat">
+                <strong>Libertad Personal:</strong> 25,626 carpetas
+                <div class="progress-bar"><div class="progress-fill" style="width: 70%; background: #2ecc71;"></div></div>
+            </div>
+            <div class="mini-stat">
+                <strong>Extorsión:</strong> 10,340 carpetas
+                <div class="progress-bar"><div class="progress-fill" style="width: 40%; background: #e67e22;"></div></div>
+            </div>
+            <ul class="stat-list" style="margin-top:10px;">
+                <li>La extorsión aumentó un 17% entre 2021 y 2022.</li>
+                <li>Los delitos contra la libertad personal crecieron un 20% en 2017.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="sources">
+        <strong>Fuente de información:</strong> México Unido Contra la Delincuencia. (2026). Obtenido de México Unido Contra la Delincuencia: https://incidenciadelictiva.mucd.org.mx
+
+
+    <div class="sources">Elaboró: Hernández Platas Meredith Kate</div>
+    </div>
+</section>
+<style>
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.stat-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-top: 5px solid var(--primary);
+}
+
+.big-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--secondary);
+    margin-bottom: 0;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.chart-bar-container {
+    margin: 15px 0;
+}
+
+.chart-label {
+    font-size: 0.75rem;
+    margin-bottom: 4px;
+    color: #444;
+}
+
+.progress-bar {
+    background: #eee;
+    height: 10px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    transition: width 1s ease-in-out;
+}
+
+.stat-list {
+    font-size: 0.85rem;
+    padding-left: 18px;
+    color: #555;
+    text-align: left;
+}
+
+.mini-stat {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+</style>
+<section id="sub6">
+    <img src="images/Image1.png" width="100%"
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=500&q=80" alt="Jóvenes hablando" style="width:100%; border-radius:10px;">
+    <div class="sources">Elaboró: López Cruz Dante Alejandro</div>
+</section>
+
+<section id="sub7">
+    <h2>Video informativo</h2>
+    <p>Un video complementario a lo antes mencionado</p>
+    <body>
+    <video src="videos/Vid1.mp4" controls>
+    </video>
+    </body>
+    <div class="sources">Fuente: CuriosaMente. (23 de Diciembre de 2018). ¿Por qué existe la violencia? Obtenido de YouTube: https://www.youtube.com/watch?v=v0uaGnCJTu4</div>
+    <div class="sources">Elaboró: Escudero Medinilla Joel Fernando</div>
+</section>
+
+<section id="sub8">
+    <h2>Podcast</h2>
+    <p>Escucha un podcast complementario, esperamos y sea de tu agrado.</p>
+    <audio controls style="width: 100%; margin-top: 1rem;">
+        <source src="audio/Audio1.mp3" type="audio/mpeg">
+    </audio>
+    <div class="sources">Fuente: PLERD. (24 de Junio de 2022). Educación El Podcast: Conductas de Violencia Normalizadas. Obtenido de YouTube: https://www.youtube.com/watch?v=KuPZuznlPi0</div>
+    <div class="sources">Elaborado por: Escudero M. Joel, Escudero O. Dámaris, Hernández P. Meredith, López C. Dante, Noriega J. Moisés, Pérez P. Karla, Rodríguez H. Ana</div>
+</section>
+
+<script>
+    function showPage(id) {
+        const sections = document.querySelectorAll('section');
+        sections.forEach(s => s.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
